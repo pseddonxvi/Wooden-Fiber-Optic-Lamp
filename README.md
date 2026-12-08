@@ -26,7 +26,7 @@ Additional supplies:
   -  Hot glue gun
   -  Thin, flexible wire (30AWG)
 
-Designed for 3.5mm thick wood sheets; I used birch.
+Designed for 3.5mm (1/8th in) thick wood sheets; I used birch. https://stcharleshardwoods.com/products/baltic-birch-plywood/russian-birch-baltic-birch-plywood-full-sheet-3-or-4-ply
 
 Wiring Diagram:
 <img width="2447" height="1827" alt="circuit_image" src="https://github.com/user-attachments/assets/39bce6e9-97ad-4a90-a0c0-77ef5bdab423" />
