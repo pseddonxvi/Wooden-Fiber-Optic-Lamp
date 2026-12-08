@@ -21,20 +21,30 @@ https://protosupplies.com/product/screw-terminal-5-08mm-3-pos-green-5-pack/
 
 Additional supplies:
   -  Electrical tape
+  -  Aluminum Foil tape
   -  CA glue
   -  Hot glue gun
   -  Thin, flexible wire (30AWG)
 
-Designed for 3.5mm thick wood sheets, I used birch.
+Designed for 3.5mm thick wood sheets; I used birch.
 
 Wiring Diagram:
 <img width="2447" height="1827" alt="circuit_image" src="https://github.com/user-attachments/assets/39bce6e9-97ad-4a90-a0c0-77ef5bdab423" />
 
 Assembly:
+<img width="1913" height="1440" alt="PXL_20261205_200544994_preview" src="https://github.com/user-attachments/assets/9c3d8840-ed26-4acb-a623-cf8c3a32a4d7" />
+
+<img width="720" height="960" alt="20251204_154145_preview" src="https://github.com/user-attachments/assets/69f8d0eb-c4d1-4709-945d-1881b95a82ad" /><img width="720" height="960" alt="20251204_154138_preview" src="https://github.com/user-attachments/assets/31e069ef-bfa2-42ec-a59a-5f234f6c4380" />
+
+<img width="720" height="960" alt="20260226_235317_preview" src="https://github.com/user-attachments/assets/5f3c4b51-2c98-4a9a-9a29-eb40522073a3" />
+
+
 ![20250711_142052](https://github.com/user-attachments/assets/1c7077a9-7928-421c-b63f-cbc4b6b7bd3c)
 
 ![11d109c2-d98a-4223-86fc-ab1358aa6515](https://github.com/user-attachments/assets/f5f7cf6a-5276-41d0-8d36-5587555013c5)
 
 Finished lamp:
-![20250711_150945(1)](https://github.com/user-attachments/assets/3d9211f4-e246-40ca-b1bf-19c9d0f3c9d0)
+
+<img width="720" height="954" alt="PXL_20261208_001242902_preview" src="https://github.com/user-attachments/assets/1d19bb2b-59b1-4bf5-8d76-7c787705d138" />
+<img width="720" height="954" alt="PXL_20261208_001129654_preview" src="https://github.com/user-attachments/assets/ae3c48f1-f76b-462f-b104-73482e92fe78" />
 
