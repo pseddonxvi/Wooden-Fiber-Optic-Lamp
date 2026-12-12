@@ -11,14 +11,14 @@ import touchio
 
 #LED setup
 nPix = 35
-pix = ledPixels(nPix, board.GP27)
+pix = ledPixels(nPix, board.GP0)
 activeLeds = [0, 2, 3, 5, 7, 9, 11, 12, 14, 16, 18, 20, 21, 23, 25, 27, 29, 30, 32, 34] #Only lighting the LEDs that shine into the fiber optics, this helps reduce energy consumption.
 
 #Adjust brightness below using a scale of 0-1
 pix.brightness = 1
 
 #Touch sensor setup
-touch = touchio.TouchIn(board.GP26)
+touch = touchio.TouchIn(board.GP1)
 print("Start touch", touch.value)
 
 #Color cycling
