@@ -2,131 +2,167 @@
 # https://github.com/pseddonxvi/Wooden-Fiber-Optic-Lamp?tab=readme-ov-file
 # S/N
 # Mfg. date:
-# FW date: 12/3/25
+# FW date: 12/11/26
 
 import board
 import neopixel
 from ledPixelsPico import *
 import touchio
 
+#LED setup
 nPix = 35
+pix = ledPixels(nPix, board.GP27)
+activeLeds = [0, 2, 3, 5, 7, 9, 11, 12, 14, 16, 18, 20, 21, 23, 25, 27, 29, 30, 32, 34] #Only lighting the LEDs that shine into the fiber optics, this helps reduce energy consumption.
 
-pix = ledPixels(nPix, board.GP0)
+#Adjust brightness below using a scale of 0-1
+pix.brightness = 1
 
-touch = touchio.TouchIn(board.GP1)
+#Touch sensor setup
+touch = touchio.TouchIn(board.GP26)
 print("Start touch", touch.value)
 
+#Color cycling
 switch = True
 mode="rainbow"
+print(mode)
 
 while True:
     
     if mode=="rainbow":
         
         for j in range(255):
-            for i in range(pix.nPix):
+            for i in activeLeds:
                 pixel_index = (i * 256 // pix.nPix) + j
                 pix.pixels[i] = pix.wheel(pixel_index & 255, 0.5)
             if touch.value:
                 mode="purple"
+                print(mode)
                 time.sleep(0.5)
                 break
             pix.pixels.show()
             time.sleep(0.01)
             
     if mode=="purple":
-        pix.setColor((255, 0, 255))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 0, 255)
+        pix.pixels.show()
         if touch.value:
             mode="seafoam"
             print(mode)
             time.sleep(0.5)
 
     if mode=="seafoam":
-        pix.setColor((0, 255, 110))
+        for i in activeLeds:
+            pix.pixels[i] = (0, 255, 110)
+        pix.pixels.show()
         if touch.value:
             mode="vanilla"
             print(mode)
             time.sleep(0.5)
  
     if mode=="vanilla":
-        pix.setColor((255, 255, 50))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 255, 50)
+        pix.pixels.show()    
         if touch.value:
             mode="red"
             print(mode)
             time.sleep(0.5)
 
     if mode=="red":
-        pix.setColor((255, 0, 0))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 0, 0)
+        pix.pixels.show()
         if touch.value:
             mode="green"
             print(mode)
             time.sleep(0.5)
 
     if mode=="green":
-        pix.setColor((10, 255, 0))
+        for i in activeLeds:
+            pix.pixels[i] = (10, 255, 0)
+        pix.pixels.show()
         if touch.value:
             mode="blue"
             print(mode)
             time.sleep(0.5)
 
     if mode=="blue":
-        pix.setColor((0, 10, 255))
+        for i in activeLeds:
+            pix.pixels[i] = (0, 10, 255)
+        pix.pixels.show()
         if touch.value:
             mode="pink"
             print(mode)
             time.sleep(0.5)
 
     if mode=="pink":
-        pix.setColor((255, 10, 100))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 10, 100)
+        pix.pixels.show()
         if touch.value:
             mode="cyan"
             print(mode)
             time.sleep(0.5)
 
     if mode=="cyan":
-        pix.setColor((0, 150, 150))
+        for i in activeLeds:
+            pix.pixels[i] = (0, 150, 150)
+        pix.pixels.show()
         if touch.value:
             mode="orange"
             print(mode)
             time.sleep(0.5)
             
     if mode=="orange":
-        pix.setColor((255, 70, 0))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 70, 0)
+        pix.pixels.show()
         if touch.value:
             mode="purple2"
             print(mode)
             time.sleep(0.5)
 
     if mode=="purple2":
-        pix.setColor((228, 26, 255))
+        for i in activeLeds:
+            pix.pixels[i] = (228, 26, 255)
+        pix.pixels.show()
         if touch.value:
             mode="yellow"
             print(mode)
             time.sleep(0.5)
             
     if mode=="yellow":
-        pix.setColor((255, 165, 0))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 165, 0)
+        pix.pixels.show()
         if touch.value:
             mode="crimsion"
             print(mode)
             time.sleep(0.5)
             
     if mode=="crimsion":
-        pix.setColor((255, 26, 26))
+        for i in activeLeds:
+            pix.pixels[i] = (255, 26, 26)
+        pix.pixels.show()
         if touch.value:
-            mode="nuclear"
+            mode="uranium"
             print(mode)
             time.sleep(0.5)
  
-    if mode=="nuclear":
-        pix.setColor((60, 133, 0))
+    if mode=="uranium":
+        for i in activeLeds:
+            pix.pixels[i] = (60, 133, 0)
+        pix.pixels.show()
         if touch.value:
             mode="perrywinkle"
             print(mode)
             time.sleep(0.5)
             
     if mode=="perrywinkle":
-        pix.setColor((117, 66, 255))
+        for i in activeLeds:
+            pix.pixels[i] = (117, 66, 255)
+        pix.pixels.show()
         if touch.value:
             mode="off"
             print(mode)
@@ -138,11 +174,3 @@ while True:
             print(mode)
             mode="rainbow"
             time.sleep(0.5)
-
-    
-    
-    
-        
-    
-
-# pix.rainbowForever(speed=0.001)
